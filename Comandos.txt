@@ -1,0 +1,27 @@
+# Atualizar pacotes
+pkg update && pkg upgrade -y
+
+# Instalar Python e dependências básicas
+pkg install python -y
+pkg install python-pip -y
+pkg install git -y
+
+# Instalar bibliotecas Python necessárias
+pip install requests
+pip install beautifulsoup4
+pip install stem
+pip install selenium
+
+# Instalar Chrome/Chromium para Selenium (opcional - modo Ultra)
+pkg install chromium -y
+
+# Instalar Tor (opcional - para proxy anônimo)
+pkg install tor -y
+
+# Dar permissão de execução ao script
+chmod +x bot_humano.py
+
+
+
+
+
